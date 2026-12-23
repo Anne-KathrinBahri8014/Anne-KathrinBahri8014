@@ -1,16 +1,20 @@
-## Hi there 👋
+# Hey folks, I'm Anne-KathrinBahri8014
 
-<!--
-**Anne-KathrinBahri8014/Anne-KathrinBahri8014** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data scientist. Enjoy the process.
 
-Here are some ideas to get you started:
+> Hello! Computer engineering student • OCaml • learning Finnish • running
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- `Python & SQL`
+- `Python & FastAPI`
+- `Python & Flask`
+- `C++`
+- `Java`
+- `Python & Django`
+- `Go & PostgreSQL`
+- Loves skiing and swimming
+- Trying to keep the plants alive
+- web performance
+- automation
+- Python
+
+_Always happy to talk shop._
